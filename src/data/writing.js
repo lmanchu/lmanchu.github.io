@@ -1,14 +1,5 @@
 export const localPosts = [
   {
-    id: "it-was-comics-now-its-ai",
-    date: "2026-11-29",
-    title: {
-      zh: "當年是漫畫，現在是 AI",
-      en: "It Was Comics. Now It's AI."
-    },
-    lang: "bilingual"
-  },
-  {
     id: "we-all-remember-that-feeling",
     date: "2026-11-29",
     title: {
