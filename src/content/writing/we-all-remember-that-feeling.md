@@ -6,6 +6,10 @@ date: "2026-11-29"
 description: "小時候，我爸媽不准我看漫畫，武俠小說和科幻小說也不行。"
 description_en: "My parents didn't let me read comics when I was a kid. Martial arts novels and science fiction were banned too."
 lang: "bilingual"
+hero: "/writing/we-all-remember-that-feeling/hero-zh.png"
+hero_en: "/writing/we-all-remember-that-feeling/hero-en.png"
+hero_alt: "黑底像素畫：一頂用棉被搭成的小帳篷，一邊的門簾掀開，裡面掛著一支手電筒，光照在一本攤開的漫畫上。左側大字：我們都記得那種感覺。下方提示字：如果是小時候的我，聽到這句話會怎麼想？"
+hero_alt_en: "Pixel art on black: a small tent made from a blanket with one flap pulled back. A flashlight hangs inside, lighting an open comic book. Large text: We All Remember That Feeling. Prompt below: How would the kid you used to be hear it?"
 ---
 
 <p class="zh">小時候，我爸媽不准我看漫畫，武俠小說和科幻小說也不行。</p>
