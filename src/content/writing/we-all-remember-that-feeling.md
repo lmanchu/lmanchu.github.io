@@ -68,6 +68,22 @@ hero_alt_en: "Pixel art on black: a small tent made from a blanket with one flap
 
 <p class="en" lang="en">That question won't always change the answer. Some things still need a no. But it changes how we say it, and it makes us willing to spend a little more time explaining why.</p>
 
+<p class="zh">說話的方式聽起來像小事，其實有實驗可以參考。<a class="org" href="https://doi.org/10.1111/j.1467-6494.1984.tb00879.x" target="_blank" rel="noopener">1984 年</a>，心理學家 Richard Koestner 和同事找來 44 個國小一、二年級的小孩畫畫。每個小孩聽到的規矩都一樣，差別只在大人怎麼說。一組是直接下命令。另一組的大人會說明理由、承認小孩的感受、給他們一點選擇，也盡量不用命令的語氣。</p>
+
+<p class="en" lang="en">How we say it sounds like a small thing, but someone has tested it. <a class="org" href="https://doi.org/10.1111/j.1467-6494.1984.tb00879.x" target="_blank" rel="noopener">In 1984</a>, psychologist Richard Koestner and his colleagues had 44 first- and second-graders paint. Every child got the same rules. The only difference was how the adult delivered them. One group simply got orders. In the other, the adult explained why, acknowledged how the kids felt, gave them some choice, and kept controlling language to a minimum.</p>
+
+<p class="zh">結果，被命令的那組之後比較不想畫，作品也比較沒有創意。另一組守的是一樣的規矩，對畫畫的興趣卻沒有被打壞。</p>
+
+<p class="en" lang="en">The kids who got orders were less interested in painting afterward, and their work was less creative. The other group followed the same rules, and their interest in painting held up.</p>
+
+<p class="zh">換到家裡，可以這樣做：先說出小孩的感受，「我知道你很想再玩一局」；再講理由；能給選擇就給，「現在停，還是這局打完再停？」；最後，界線還是要守住。</p>
+
+<p class="en" lang="en">At home, that might look like this. Name the feeling first: "I know you really want one more round." Give the reason. Offer a choice when you can: "Stop now, or stop when this round ends?" Then hold the line.</p>
+
+<p class="zh">規矩可以一模一樣，小孩記住的，是你說話的方式。</p>
+
+<p class="en" lang="en">The rules can be exactly the same. What kids remember is how you said them.</p>
+
 <p class="zh">我們都當過小孩，都記得被管的感覺。那份記憶是當大人最好的參考，不要長大以後就把它丟掉。</p>
 
 <p class="en" lang="en">We were all kids once. We all remember what it felt like to be told what to do. That memory is the best reference an adult has. Don't throw it away just because you grew up.</p>
