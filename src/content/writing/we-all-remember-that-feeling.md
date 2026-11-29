@@ -84,6 +84,38 @@ hero_alt_en: "Pixel art on black: a small tent made from a blanket with one flap
 
 <p class="en" lang="en">The rules can be exactly the same. What kids remember is how you said them.</p>
 
+<p class="zh">回到今天。當年被禁的是漫畫，現在家長擔心的可能是 AI。這種擔心也不是第一次。<a class="org" href="https://blogs.loc.gov/law/2022/10/the-senate-comic-book-hearings-of-1954/" target="_blank" rel="noopener">1954 年</a>，美國精神科醫師 Fredric Wertham 出書說漫畫是青少年犯罪的重要原因，美國漫畫業後來自己訂了 Comics Code 審查內容。多年後有學者回頭檢查他的研究資料，發現他誇大，甚至<a class="org" href="https://doi.org/10.1353/lac.2012.0024" target="_blank" rel="noopener">捏造了證據</a>。台灣從 <a class="org" href="https://www.mirrormedia.mg/story/amp/20180806gamepapa3" target="_blank" rel="noopener">1966 年起</a>，漫畫出版前也要先送國立編譯館審查，一直到解嚴以後才廢止。</p>
+
+<p class="en" lang="en">Back to today. It used to be comics; now what parents worry about might be AI. This isn't the first time. <a class="org" href="https://blogs.loc.gov/law/2022/10/the-senate-comic-book-hearings-of-1954/" target="_blank" rel="noopener">In 1954</a>, American psychiatrist Fredric Wertham published a book arguing that comics were a major cause of juvenile delinquency, and the comics industry went on to adopt the Comics Code to police its own content. Years later, a researcher went back through his files and found that he had overstated, and in places <a class="org" href="https://doi.org/10.1353/lac.2012.0024" target="_blank" rel="noopener">fabricated</a>, his evidence. In Taiwan, <a class="org" href="https://www.mirrormedia.mg/story/amp/20180806gamepapa3" target="_blank" rel="noopener">starting in 1966</a>, comics had to be reviewed by the National Institute for Compilation and Translation before publication, and the system wasn't abolished until after martial law ended.</p>
+
+<p class="zh">之後被擔心的換成電視，再換成電動，再換成手機。回頭看，大部分的擔心都過頭了。但「大部分」不等於「每一次」。社會心理學家 Jonathan Haidt 在 2024 年的《<a class="org" href="https://www.anxiousgeneration.com/pdfs/four-norms.pdf" target="_blank" rel="noopener">The Anxious Generation</a>》裡主張，手機和社群媒體跟漫畫不一樣，它們是為了讓人停不下來而設計的。也有研究者不同意，發展心理學家 Candice Odgers 在<a class="org" href="https://doi.org/10.1038/d41586-024-00902-2" target="_blank" rel="noopener">《Nature》的書評</a>裡認為，目前的研究還撐不起他說的因果關係。這場爭論還沒有結論。</p>
+
+<p class="en" lang="en">After comics, the worry moved to TV, then video games, then phones. Looking back, most of those worries were overblown. But "most" doesn't mean "every time." In <a class="org" href="https://www.anxiousgeneration.com/pdfs/four-norms.pdf" target="_blank" rel="noopener"><em>The Anxious Generation</em></a> (2024), social psychologist Jonathan Haidt argues that phones and social media are different from comics because they're designed to keep you from stopping. Not every researcher agrees: developmental psychologist Candice Odgers <a class="org" href="https://doi.org/10.1038/d41586-024-00902-2" target="_blank" rel="noopener">reviewed the book in <em>Nature</em></a> and argued that the research doesn't yet support the causal story he tells. The debate isn't settled.</p>
+
+<p class="zh">我現在的工作是做個人 AI。站在做產品的這一邊，我覺得 Haidt 至少說對了一件事：問題不在科技新不新，而在產品是為了什麼而設計。漫畫不知道你看到第幾頁，也不會為了讓你多看一頁去改下一格的內容。很多 app 會。AI 也一樣，它可以被設計成幫你把事情做完就讓你走，也可以被設計成讓你一直聊下去。</p>
+
+<p class="en" lang="en">I build personal AI for a living. From the product side, I think Haidt gets at least one thing right: the question isn't whether a technology is new. It's what the product is designed to do. A comic doesn't know which page you're on, and it won't change the next panel to keep you reading. Plenty of apps will. AI is the same. It can be designed to help you finish something and let you go, or it can be designed to keep you talking.</p>
+
+<p class="zh">所以面對 AI，我不覺得家長第一步是決定准不准。禁止只會讓小孩躲起來用，你就再也看不到他怎麼用。比較有用的，是跟小孩一起用，再一起問幾個問題：</p>
+
+<p class="en" lang="en">So with AI, I don't think a parent's first move is deciding yes or no. A ban just sends kids underground, and then you can't see how they use it at all. What works better is using it together, and asking a few questions along the way:</p>
+
+<p class="zh">它想讓你留下來，還是幫你做完事情就讓你走？</p>
+
+<p class="en" lang="en">Does it want you to stay, or does it help you finish and let you go?</p>
+
+<p class="zh">你跟它說過的話，它會記得嗎？誰看得到？</p>
+
+<p class="en" lang="en">Does it remember what you tell it? Who else can see that?</p>
+
+<p class="zh">你分得出來它是機器，不是朋友嗎？</p>
+
+<p class="en" lang="en">Can you tell it's a machine and not a friend?</p>
+
+<p class="zh">這幾個問題，大人自己用 AI 的時候也該問。當年我們偷看的漫畫，不會記得我們，也不會想辦法讓我們多看一頁。這是今天真正不一樣的地方。</p>
+
+<p class="en" lang="en">Adults should ask themselves the same questions when they use AI. The comics we read in secret never remembered us, and they never tried to keep us on one more page. That's what is actually different today.</p>
+
 <p class="zh">我們都當過小孩，都記得被管的感覺。那份記憶是當大人最好的參考，不要長大以後就把它丟掉。</p>
 
 <p class="en" lang="en">We were all kids once. We all remember what it felt like to be told what to do. That memory is the best reference an adult has. Don't throw it away just because you grew up.</p>
