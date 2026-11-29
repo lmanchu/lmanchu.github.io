@@ -1,5 +1,14 @@
 export const localPosts = [
   {
+    id: "we-all-remember-that-feeling",
+    date: "2026-11-29",
+    title: {
+      zh: "我們都記得那種感覺",
+      en: "We All Remember That Feeling"
+    },
+    lang: "bilingual"
+  },
+  {
     id: "you-cant-download-accountability",
     date: "2026-10-27",
     title: {
