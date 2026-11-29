@@ -4,12 +4,6 @@ export const mediumProfile = "https://medium.com/@lmanchu";
 
 export const mediumPosts = [
   {
-    "date": "2025-12-31",
-    "title": "2025 年終回顧：與 Claude Code 一起打造 MAGI System 的三個月",
-    "url": "https://medium.com/@lmanchu/2025-%E5%B9%B4%E7%B5%82%E5%9B%9E%E9%A1%A7-%E8%88%87-claude-code-%E4%B8%80%E8%B5%B7%E6%89%93%E9%80%A0-magi-system-%E7%9A%84%E4%B8%89%E5%80%8B%E6%9C%88-7e37d0195d77",
-    "locked": true
-  },
-  {
     "date": "2025-12-11",
     "title": "標準戰爭 2.0：為何 MCP 沒遇到 DisplayPort 的命運？",
     "url": "https://medium.com/@lmanchu/%E6%A8%99%E6%BA%96%E6%88%B0%E7%88%AD-2-0-%E7%82%BA%E4%BD%95-mcp-%E6%B2%92%E9%81%87%E5%88%B0-displayport-%E7%9A%84%E5%91%BD%E9%81%8B-bdcc82604b20",
